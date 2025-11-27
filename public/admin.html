@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="logo-header">
+    <img src="nfsu logo.png" alt="nfsu logo" id="nfsulogo">
+  </header>
+
+  <nav class="main-nav-bar">
+    <div class="nav-content">
+      <h1 class="nav-title">NFSU Volleyball</h1>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/roster.html">Roster</a></li>
+        <li><a href="/schedule.html">Schedule</a></li>
+        <li><a href="/results.html">Results</a></li>
+        <li><a href="/admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="containerAdmin">
+    
+    <div id="login-form-container">
+      <h2>Admin Login</h2>
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required>
+        
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        
+        <button type="submit">Login</button>
+        <p id="login-message"></p>
+      </form>
+    </div>
+
+    <div id="admin-panel">
+      <h2>Welcome, <span id="admin-username"></span>!</h2>
+      <button id="logout-button">Logout</button>
+      <hr>
+
+      <h3>Add New Player</h3>
+      <form id="add-player-form">
+        <input type="text" name="name" placeholder="Player Name" required>
+        <input type="text" name="position" placeholder="Position">
+        <input type="number" name="jersey_number" placeholder="Jersey Number">
+        <input type="number" name="academic_year" placeholder="Academic Year (e.g., 3)">
+        <input type="text" name="image_url" placeholder="Image URL (optional)">
+        <button type="submit">Add Player</button>
+      </form>
+      <p id="player-message"></p>
+      
+      <hr>
+
+      <h3>Add New Event</h3>
+      <form id="add-event-form">
+        <select name="event_type" required>
+          <option value="Match">Match</option>
+          <option value="Practice">Practice</option>
+        </select>
+        <input type="text" name="title" placeholder="Event Title (e.g., 'vs. IIT Delhi')" required>
+        <input type="datetime-local" name="event_date" required>
+        <input type="text" name="location" placeholder="Location" required>
+        <input type="text" name="opponent_name" placeholder="Opponent Name (if Match)">
+        <button type="submit">Add Event</button>
+      </form>
+      <p id="event-message"></p>
+      
+      <hr>
+      
+      <h3>Update Match Scores</h3>
+      <div id="update-scores-container">
+        </div>
+    </div>
+
+  </main>
+  
+  <script src="/js/admin.js"></script>
+</body>
+</html>

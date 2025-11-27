@@ -1,0 +1,250 @@
+/* --- public/css/style.css FILE --- */
+
+/* --- GLOBAL STYLES --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  background: rgb(251, 235, 235);
+  color: #333;
+}
+
+/* --- NEW HEADER: TOP LOGO BAR --- */
+.logo-header {
+  background: rgb(251, 235, 235); /* Your original top bar color */
+  padding: 10px;
+  text-align: center; /* Centers the logo */
+}
+
+#nfsulogo {
+  height: 120px; /* A good, fixed height */
+  width: auto;  /* Let width adjust automatically */
+}
+
+/* --- NEW HEADER: GRADIENT NAV BAR --- */
+.main-nav-bar {
+  /* Your gradient */
+  background: linear-gradient(to right, 
+    #004AAD,  
+    #DA2C1C,  
+    #FDB927   
+  );
+  padding: 0 1rem; /* Add some horizontal padding */
+}
+
+/* This container holds the title and links */
+.nav-content {
+  display: flex;
+  justify-content: space-between; /* This is the key! */
+  align-items: center;
+  
+  /* This centers the content and matches your .container width */
+  max-width: 1000px;
+  margin: 0 auto; 
+}
+
+.nav-title {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+/* --- NEW HEADER: NAV LINKS --- */
+.main-nav-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* Makes links horizontal */
+  gap: 1.5rem;   /* Space between links */
+}
+
+.main-nav-bar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 1rem 0; /* Gives the nav bar its height */
+  display: block;
+}
+
+.main-nav-bar ul li a:hover {
+  color: #324e9b;
+}
+
+
+/* --- REMAINDER OF YOUR ORIGINAL STYLES --- */
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Card styles for players/events */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  color:white;
+  background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 500px;
+  margin-bottom: 2rem;
+}
+
+form input, form select, form button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background: #003366;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+form button:hover {
+  background: #0055aa;
+}
+
+#admin-panel {
+  display: none; /* Hidden by default */
+}
+/* --- NEW HERO STYLES --- */
+
+/* The full-width dark container */
+.hero {
+  background: #111; /* Dark background like the VNL theme */
+  color: white;
+  padding: 4rem 1rem; /* Gives it spacing (4rem top/bottom, 1rem left/right) */
+  width: 100%;
+}
+
+/* This keeps the hero text centered and aligned with your other content */
+.hero-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Style for the main hero headline */
+.hero-content h2 {
+  font-size: 2.5rem; /* Big, bold text */
+  font-weight: bold;
+  margin: 0 0 1rem 0;
+}
+
+/* Style for the hero sub-text */
+.hero-content p {
+  font-size: 1.2rem;
+  opacity: 0.9; /* Slightly less bright than the headline */
+}
+
+
+/* --- FADE-IN ANIMATION --- */
+
+/* 1. Define the animation */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Text starts 20px lower */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Text moves up to its final spot */
+  }
+}
+
+/* 2. Apply the animation to any element with the .fade-in class */
+.fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}
+
+.container1{
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color:white;
+  background: linear-gradient(to right, 
+    #004AAD,  
+    #DA2C1C,  
+    #FDB927   
+  );
+}
+.containerResults{
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color:white;
+  background: linear-gradient(to right, 
+    #004AAD,  
+    #DA2C1C,  
+    #FDB927   
+  );
+}
+.containerSchedule{
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color:white;
+  background: linear-gradient(to right, 
+    #004AAD,  
+    #DA2C1C,  
+    #FDB927   
+  );
+}
+.containerAdmin{
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color:white;
+  background: linear-gradient(to right, 
+    #004AAD,  
+    #DA2C1C,  
+    #FDB927   
+  );
+}
+
+/* --- NAV TITLE HOVER EFFECT --- */
+.nav-title {
+  /* This makes the color change smooth */
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-title:hover {
+  color:  #0055aa /* Or any color you want, like your 'blue' */
+}
